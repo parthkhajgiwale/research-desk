@@ -290,4 +290,4 @@ You get a verdict card, evidence grouped by stance with quotes, and an evidence 
 
 ## Write-up
 
-A detailed walkthrough of the design and the real runs behind these screenshots is in the accompanying blog post: **[Medium link]**.
+A detailed walkthrough of the design and the real runs behind these screenshots is in the accompanying blog post: **[Building a Research Desk That Can't Cite What a Page Never Said](https://medium.com/@parth.khajgiwale/building-a-research-desk-that-cant-cite-what-a-page-never-said-e580c27cd306)**.
