@@ -1,4 +1,4 @@
-# 🔬 Research Desk
+# Research Desk
 
 A local, multi-agent web research app with **verified citations** and a **fact-check mode** that is allowed to say *"Not enough evidence"*.
 
