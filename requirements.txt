@@ -1,0 +1,7 @@
+django
+requests
+trafilatura
+ddgs
+agno
+ollama
+openai

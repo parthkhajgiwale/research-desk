@@ -1,0 +1,70 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Research desk</title>
+  <link rel="stylesheet" href="{% static 'desk/style.css' %}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="top">
+    <span class="brand">Research desk</span>
+    <button type="button" id="reset" class="textbtn">Start over</button>
+  </header>
+
+  <div class="shell">
+    <aside id="rail" class="rail" hidden>
+      <h2>Progress</h2>
+      <ol id="steps"></ol>
+      <details>
+        <summary>Activity log</summary>
+        <ul id="log"></ul>
+      </details>
+    </aside>
+
+    <main>
+      <section id="intro">
+        <h1>Ask a question and see what the sources say.</h1>
+        <p>It searches the web, reads the pages, and checks each sentence against the page it cites.</p>
+      </section>
+
+      <div id="answers" aria-live="polite"></div>
+
+      <div class="dock">
+        <form id="form">
+          <label for="input" class="sr">Your question or claim</label>
+          <textarea id="input" rows="2" maxlength="600" placeholder="Ask a research question"></textarea>
+          <div class="formrow">
+            <div class="modes" role="group" aria-label="Mode">
+              <button type="button" data-mode="research" aria-pressed="true">Research</button>
+              <button type="button" data-mode="factcheck" aria-pressed="false">Fact-check</button>
+            </div>
+            <button id="send" class="primary" type="submit">Search</button>
+          </div>
+        </form>
+      </div>
+
+      <section id="examples">
+        <h2>Try one of these</h2>
+        <ul data-for="research">
+          <li><button type="button">What are the main causes of the decline in honeybee populations?</button></li>
+          <li><button type="button">How has global solar power capacity grown over the last decade? Show a graph</button></li>
+          <li><button type="button">What are the health effects of intermittent fasting?</button></li>
+        </ul>
+        <ul data-for="factcheck" hidden>
+          <li><button type="button">Cracking your knuckles causes arthritis</button></li>
+          <li><button type="button">Humans only use 10 percent of their brains</button></li>
+          <li><button type="button">Lightning never strikes the same place twice</button></li>
+        </ul>
+      </section>
+
+      <p class="foot">Runs on your computer with {{ model }}. Reads up to {{ max_sources }} pages per question.</p>
+    </main>
+  </div>
+
+  <script src="{% static 'desk/app.js' %}"></script>
+</body>
+</html>
